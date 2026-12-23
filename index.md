@@ -1,0 +1,1 @@
+Privacy Policy & Terms: This is a personal app used only by its owner. It reads the owner's own Google Calendar (and Gmail, if enabled) to create daily schedule reminders. Data is processed only on the owner's server and is never sold or shared with third parties.
